@@ -1,4 +1,4 @@
-package com.e_commerce.Souq;
+package com.e_commerce.souq;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
